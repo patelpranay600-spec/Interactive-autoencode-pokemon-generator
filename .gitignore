@@ -1,6 +1,8 @@
 ﻿__pycache__/
 *.pyc
+.venv/
 cache/
-checkpoints/
-*.pt
-*.pth
+samples_vae/
+checkpoints/*.pt
+*.png
+!assets/*.png

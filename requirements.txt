@@ -1,0 +1,8 @@
+torch>=2.5.0
+torchvision
+transformers
+datasets
+lpips
+pillow
+tqdm
+streamlit>=1.49.0
